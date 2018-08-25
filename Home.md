@@ -1,2 +1,2 @@
-#WardScript Tutorial
+# WardScript Tutorial
 
