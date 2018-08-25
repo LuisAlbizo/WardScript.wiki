@@ -35,7 +35,7 @@ A node in wardscript is similar to a structure in c, but dynamically typed as in
 
 ### Loops
 
-
+A loop is equivalent to a `while True` or a `while (1)`
 
 
 
