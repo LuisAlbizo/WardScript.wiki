@@ -19,6 +19,7 @@ There is only 4 data types in wardscript:
 
 ### Byte
 A byte is a unsigned integer lesser than 256
+
 ```
 b1 := 0,
 b2 := 255;
