@@ -18,7 +18,11 @@ There is only 4 data types in wardscript:
 * Function
 
 ### Byte
-A byte is a unsigned integer lesser than 256;
+A byte is a unsigned integer lesser than 256
+```
+b1 := 0,
+b2 := 255;
+```
 
 ### Nil
 
