@@ -1,7 +1,13 @@
 # WardScript Tutorial
 
-## What is WardScript?
+### What is WardScript?
 
 WardScript is a minimalist programming language
+
+* [[Basic Tutorial]]
+
+
+
+
 
 
