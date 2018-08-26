@@ -2,7 +2,7 @@
 
 ## Variables
 
-A variable in wardscript can contain letters **a**-**z**, **A**-**Z**### , numbers: **0**-**9**, and a few special symbols: **_ $ '**.
+A variable name in wardscript can contain letters **a**-**z**, **A**-**Z** , numbers: **0**-**9**, and a few special symbols: **_ $ '**.
 
 ```
 a := 12;
