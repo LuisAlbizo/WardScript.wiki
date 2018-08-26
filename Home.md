@@ -4,6 +4,7 @@
 
 WardScript is a minimalist programming language
 
+## Index
 * [[Basic Tutorial]]
 
 
