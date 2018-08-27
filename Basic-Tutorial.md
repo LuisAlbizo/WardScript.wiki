@@ -90,7 +90,7 @@ end;
 
 ```
 
-** *Notes* **
+***Notes***
 * *The argument list may be empty so the argument list won't take any argument at momento of call.*
 
 ## Control Flow
