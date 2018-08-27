@@ -11,12 +11,15 @@ WardScript is a minimalistic high-level programming language, supports structure
 
 ## Index
 * [[Basic Tutorial]]
-    * [Variables](Basic-Tutorial#variables)
-    * [Data Types](Basic-Tutorial#data-types)
-    * [Control Flow](Basic-Tutorial#control-flow)
-* [[Advanced Features]]
+    * [Strings](Basic-Tutorial#strings)
+    * [Lists](Basic-Tutorial#lists)
+    * [Lambdas](Basic-Tutorial#lambdas)
+* [[Advanced Tutorial]]
+    * [Variables](Advanced-Tutorial#variables)
+    * [Data Types](Advanced-Tutorial#data-types)
+    * [Control Flow](Advanced-Tutorial#control-flow)
+    * [Essential functions](Advanced-Tutorial#essential-functions)
 * [[Design]]
 * [[Implementation]]
 * [[Purpose]]
-
 
