@@ -1,5 +1,7 @@
 # Introduction
 
+This tutorial is intended for users who already know at least one high level language such as lua or Python.
+WardScript claims to be simple and easy to learn, but it's recommended to have a basic knowledge on programming.
 
 ## Variables
 
@@ -110,8 +112,7 @@ end;
 
 ```
 
-**Notes**
-* *The argument list may be empty so the argument list won't take any argument at moment of call.*
+**Notes** *The argument list may be empty so the argument list won't take any argument at moment of call.*
 * *The 'return variable' may or may not be declared inside the function body, but it has to exist in the scope at the momento of call. (an example is function f2)*
 * *The 'exit' keyword it's like a return in the sense it breaks the flow of the function and the function return whatever the return variable has in that moment. (example of use in f2')*
 
@@ -123,11 +124,26 @@ end;
 
 A loop is equivalent to a `while True` or a `while (1)`
 
+## Essential functions
 
+This is a list of very useful functions that are essential when programming.
 
+* print
+```
+print(72, 101, 108, 108, 111, 32, 87, 111, 114, 108, 100, 33, 10);
 
-
-
+? print is a built-in function that takes any number of arguments and prints the byte character.
+ This would print out: "Hello world!" and a newline (because the last 10 represents a newline)
+ print always returns nil ?
+```
+* present
+```
+a := 10, x := { data := 16 };
+present(a, x, x.data, present, nil);
+? present is a built-in function that takes any number of arguments and prints a human readable representation.
+ This would print out: "10 <node at 0x23456789> 16 <function at 0x2248dd00> <nil> " and a newline 
+ present always returns nil ?
+```
 
 
 
