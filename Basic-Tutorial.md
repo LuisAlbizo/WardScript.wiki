@@ -52,11 +52,8 @@ root := {
 };
 ```
 
-To modify a member value
-
-```
-root.data := 1;
-```
+To access a member: `root.data` (this is an expression)
+To modify a member value: `root.data := 1` (this is an statement)
 
 ### Function
 
@@ -118,11 +115,21 @@ end;
 
 ## Control Flow
 
+
+
 ### If clauses
 
 ### Loops
 
-A loop is equivalent to a `while True` or a `while (1)`
+A loop is a sequence of statements which is specified once but which may be carried out several times in succession until some condition is met, or indefinitely.
+
+A loop in wardscript is equivalent to a `while True`
+
+```
+loop
+    ? Block of code ?
+end
+```
 
 ## Essential functions
 
