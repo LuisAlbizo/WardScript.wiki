@@ -112,7 +112,7 @@ end;
 
 **Notes**
 * *The argument list may be empty so the argument list won't take any argument at moment of call.*
-* *The 'return variable' may not be declared inside the function body, but it has to exist in the scope at the momento of call. (an example is function f2)*
+* *The 'return variable' may or may not be declared inside the function body, but it has to exist in the scope at the momento of call. (an example is function f2)*
 * *The 'exit' keyword it's like a return in the sense it breaks the flow of the function and the function return whatever the return variable has in that moment. (example of use in f2')*
 
 ## Control Flow
