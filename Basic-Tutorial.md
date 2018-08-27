@@ -1,4 +1,5 @@
-# Syntaxis
+# Introduction
+
 
 ## Variables
 
@@ -56,6 +57,41 @@ root.data := 1;
 ```
 
 ### Function
+
+Functions in wardscript are first-class values ([wikipedia](https://en.wikipedia.org/wiki/First-class_function
+)). To declare a function we must assign it to a variable.
+The syntax to declare a function is the following:
+
+```
+func arg1, arg2, arg3: result:
+    ? Block of code ?
+    result := 0;
+end
+```
+
+More examples:
+```
+f := func x, y: x:
+    x := x + y;
+end;
+
+f2 := func x, y: nil:
+
+end,
+
+f2' := func x, y: nil:
+
+end;
+
+hello := func : nil:
+    ? A function does not necessarily have to have arguments. ?
+    print("Hello World!",10);
+end;
+
+```
+
+** *Notes* **
+* *The argument list may be empty so the argument list won't take any argument at momento of call.*
 
 ## Control Flow
 
