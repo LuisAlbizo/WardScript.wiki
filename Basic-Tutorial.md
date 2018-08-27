@@ -65,7 +65,6 @@ The syntax to declare a function is the following:
 ```
 func arg1, arg2, arg3: result:
     ? Block of code ?
-    result := 0;
 end
 ```
 
@@ -76,11 +75,32 @@ f := func x, y: x:
 end;
 
 f2 := func x, y: nil:
-
+    if x > y then
+        present(x);
+    else
+        if y > x then
+            present(y);
+        else
+            present(x, y);
+        end
+    end
 end,
 
 f2' := func x, y: nil:
+    if x > y then
+        present(x);
+        exit;
+    end
 
+    if y > x then
+        present(y);
+        exit;
+    end
+
+    if x == y then
+        present(x, y);
+        exit;
+    end;
 end;
 
 hello := func : nil:
@@ -91,7 +111,9 @@ end;
 ```
 
 **Notes**
-* *The argument list may be empty so the argument list won't take any argument at momento of call.*
+* *The argument list may be empty so the argument list won't take any argument at moment of call.*
+* *The 'return variable' may not be declared inside the function body, but it has to exist in the scope at the momento of call. (an example is function f2)*
+* *The 'exit' keyword it's like a return in the sense it breaks the flow of the function and the function return whatever the return variable has in that moment. (example of use in f2')*
 
 ## Control Flow
 
