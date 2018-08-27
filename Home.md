@@ -11,6 +11,8 @@ WardScript is a minimalistic high-level programming language, supports structure
 
 ## Index
 * [[Basic Tutorial]]
+* [[Design]]
+* [[Purpose]]
 
 
 
