@@ -113,9 +113,23 @@ end;
 * *The 'return variable' may or may not be declared inside the function body, but it has to exist in the scope at the momento of call. (an example is function f2)*
 * *The 'exit' keyword it's like a return in the sense it breaks the flow of the function and the function return whatever the return variable has in that moment. (example of use in f2')*
 
+## Operators
+
+The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && || ! #**.
+
+### Binary operators
+Arithmetic:
+
+| Operator | Description | Example  |
+|:---:|:--- |:---:|
+| +   | Addition. | `b := 17 + 90;` (b is 107) |
+| -   | Substraction.| `b := 170 - 90;` (b is 80) |
+| <<  | Left Shift.| `b := 3 << 2;` (b is 12) |
+| >>  | Right Shift.| `b := 30 >> 2;` (b is 7) |
+***Important:** Only valid if the two operands are byte values*
+
+
 ## Control Flow
-
-
 
 ### If clauses
 
@@ -130,6 +144,21 @@ loop
     ? Block of code ?
 end
 ```
+
+A few examples:
+```
+i := 0;
+loop
+    if i >= 200 then
+        exit;
+    else
+        present(i);
+        i := i + 1;
+    end
+end
+```
+
+The **exit** keyword its essential on loops, every loop should have a way to break the cycle.
 
 ## Essential functions
 
