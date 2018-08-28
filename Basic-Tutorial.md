@@ -126,6 +126,7 @@ Arithmetic:
 | -   | Substraction.| `b := 170 - 90;` (b is 80) |
 | <<  | Left Shift.| `b := 3 << 2;` (b is 12) |
 | >>  | Right Shift.| `b := 30 >> 2;` (b is 7) |
+
 ***Important:** Only valid if the two operands are byte values*
 
 
