@@ -15,7 +15,7 @@ To download the interpreter check [Repository](https://github.com/LuisAlbizo/War
 * [[Basic Tutorial]]
     * [Variables](Basic-Tutorial#variables)
     * [Data Types](Basic-Tutorial#data-types)
-    * [Operators](BasicTutorial#operators)
+    * [Operators](Basic-Tutorial#operators)
     * [Control Flow](Basic-Tutorial#control-flow)
     * [Essential functions](Basic-Tutorial#essential-functions)
 * [[Advanced Tutorial]]
