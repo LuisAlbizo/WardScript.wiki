@@ -129,6 +129,18 @@ Arithmetic:
 
 ***Important:** Only valid if the two operands are byte values*
 
+Relational:
+
+| Operator | Description | Example  |
+|:---:|:--- |:---:|
+| < | Less than | `b := 8 < 9;` (b is 1) |
+| <= | Less than or equal to | `b := 8 <= 9;` (b is 1) |
+| > | Greater than | `b := 2 > 2;` (b is 0) |
+| >= | Greater than or equal to | `b := 2 >= 2;` (b is 1) |
+| == | Equal to | `b := 3 == 2;` (b is 0) |
+| /= | Not equal to | `b := 3 /= 2;` (b is 1) |
+
+*Note: the result is either 0 or a 1, this serves as a boolean value.*
 
 ## Control Flow
 
