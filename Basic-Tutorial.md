@@ -3,6 +3,10 @@
 This tutorial is intended for users who already know at least one high level language such as lua or Python.
 WardScript claims to be simple and easy to learn, but it's recommended to have a basic knowledge on programming.
 
+WardScript has only 8 keywords: **if then else end loop func nonlocal exit**.
+
+To run a wardscript program just run: `ward script_name` (you need to install the interpreter first)
+
 ## Variables
 
 A variable name in wardscript can contain letters **a**-**z**, **A**-**Z** , numbers: **0**-**9**, and a few special symbols: **_ $ '**.
