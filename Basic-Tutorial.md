@@ -140,7 +140,7 @@ The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && 
 | /= | Not equal to | `b := 3 /= 2;` (b is 1) |
 
 *Note: the result is either 0 or 1, this serves as a boolean value.*
-***Important:** Only valid if the two operands are byte values*
+***Important:** Only valid if the two operands are byte values except for **==** and **/=***
 
 * Logical:
 
