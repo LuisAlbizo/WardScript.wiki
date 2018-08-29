@@ -147,14 +147,14 @@ The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && 
 | Operator | Description | Example  |
 |:---:|:--- |:---:|
 | && | And | `b := 0 && 1;` (b is 0) |
-| || | Or | `b := 0 || 1;` (b is 1) |
+| \|\| | Or | `b := 0 || 1;` (b is 1) |
 
 * Unary:
 
 | Operator | Description | Example  |
 |:---:|:--- |:---:|
 | ! | Not | `b := !1;` (b is 0) |
-|#| Or  | `b := #0;` (b is 0 |
+| # | Reduce | see [Reduce Operator](Advanced-Tutorial#reduce-operator) |
 
 
 ## Control Flow
