@@ -115,9 +115,8 @@ end;
 
 ## Operators
 
-The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && || ! #**.
+The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && ||  #**.
 
-### Binary operators
 * Arithmetic:
 
 | Operator | Description | Example  |
