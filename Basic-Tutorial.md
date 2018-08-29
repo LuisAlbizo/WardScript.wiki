@@ -52,8 +52,7 @@ root := {
 };
 ```
 
-To access a member: `root.data` (this is an expression)
-To modify a member value: `root.data := 1` (this is an statement)
+To access a member the syntax is: `root.data` (this is an expression) and to modify a member value: `root.data := 1` (this is an statement)
 
 ### Function
 
@@ -205,7 +204,7 @@ end
 
 A loop is a sequence of statements which is specified once but which may be carried out several times in succession until some condition is met, or indefinitely.
 
-A loop in wardscript is equivalent to a `while (true)` in other languages and the sintaxis is the following:
+A loop in wardscript is equivalent to a `while (true)` in other languages and the syntaxis is the following:
 
 ```
 loop
