@@ -156,6 +156,19 @@ The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && 
 | ! | Not | `b := !1;` (b is 0) |
 | # | Reduce | see [Reduce Operator](Advanced-Tutorial#reduce-operator) |
 
+### Boolean Values
+
+In wardscript there is no boolean datatype, instead it uses byte values as boolean, the 0 means False, and any other byte means True.
+
+| DataType | Boolean Value |
+|:--------:|:-------------:|
+| Byte (0) | 0 |
+| Byte (1 to 255) | 1 |
+| Nil | 0 |
+| Node | 1 |
+| Function | 1 |
+
+The 'boolean value' is used on the if-condition and can be obtained by using the function `bool(obj)`.
 
 ## Control Flow
 
