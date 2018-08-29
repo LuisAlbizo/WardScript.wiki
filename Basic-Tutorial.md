@@ -153,8 +153,7 @@ The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && 
 | Operator | Description | Example  |
 |:---:|:--- |:---:|
 | ! | And | `b := 0 && 1;` (b is 0) |
-
-|  | And | `b := 0 && 1;` (b is 0) |
+|#| Or  | `b := 0 || 1;` (b is 1) |
 
 
 ## Control Flow
