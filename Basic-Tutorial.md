@@ -149,11 +149,12 @@ The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && 
 | && | And | `b := 0 && 1;` (b is 0) |
 | || | Or | `b := 0 || 1;` (b is 1) |
 
-* Unary
+* Unary:
+
 | Operator | Description | Example  |
 |:---:|:--- |:---:|
-| ! | And | `b := 0 && 1;` (b is 0) |
-|#| Or  | `b := 0 || 1;` (b is 1) |
+| ! | Not | `b := !1;` (b is 0) |
+|#| Or  | `b := #0;` (b is 0 |
 
 
 ## Control Flow
