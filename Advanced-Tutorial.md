@@ -4,4 +4,7 @@
 
 ## Lambdas
 
+## Reduce operator
+
+## Closures and the nonlocal keyword
 
