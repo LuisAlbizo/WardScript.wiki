@@ -9,7 +9,7 @@ WardScript is a minimalistic high-level programming language, supports structure
 * Type inference
 * Structured programming
 
-To download the interpreter check [Repository](https://github.com/LuisAlbizo/WardScript/).
+To download the interpreter check the [repository](https://github.com/LuisAlbizo/WardScript/).
 
 ## Index
 * [[Basic Tutorial]]
@@ -22,6 +22,8 @@ To download the interpreter check [Repository](https://github.com/LuisAlbizo/War
     * [Strings](Advanced-Tutorial#strings)
     * [Lists](Advanced-Tutorial#lists)
     * [Lambdas](Advanced-Tutorial#lambdas)
+    * [Reduce Operator](Advanced-Tutorial#reduce-operator)
+    * [Closures and the nonlocal keyword](Advanced-Tutorial#closures-and-the-nonlocal-keyword)
 * [[Design]]
 * [[Implementation]]
 * [[Purpose]]
