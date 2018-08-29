@@ -174,11 +174,38 @@ The 'boolean value' is used on the if-condition and can be obtained by using the
 
 ### If clauses
 
+Use the if-statement to specify a block of code to be executed if a condition is true and add an 'else' block to execute if the condition is not met.
+
+There are 2 syntax to create an if:
+
+```
+if cond then
+    ? block-if ?
+end
+
+if cond then
+    ? block-if ?
+else
+    ? block-else ?
+end
+```
+Another example:
+
+```
+b := 20;
+
+if b > 20 then
+    print("b is over 20");
+else
+    print("b is not over 20");
+end
+```
+
 ### Loops
 
 A loop is a sequence of statements which is specified once but which may be carried out several times in succession until some condition is met, or indefinitely.
 
-A loop in wardscript is equivalent to a `while True`
+A loop in wardscript is equivalent to a `while (true)` in other languages and the sintaxis is the following:
 
 ```
 loop
