@@ -251,6 +251,13 @@ present(a, x, x.data, present, nil);
  This would print out: "10 <node at 0x23456789> 16 <function at 0x2248dd00> <nil> " and a newline 
  present always returns nil ?
 ```
+* finish
+```
+nonlocal exit_code := 23; 
+finish();
+finish(23); ? also valid ?
+? finish is a built-in function that may take one argument and finish the program. ?
+```
 
 
 
