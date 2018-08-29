@@ -118,7 +118,7 @@ end;
 The operators in wardscript are the following: **+  -  <<  >>  <  <=  >  >=  && || ! #**.
 
 ### Binary operators
-Arithmetic:
+* Arithmetic:
 
 | Operator | Description | Example  |
 |:---:|:--- |:---:|
@@ -129,7 +129,7 @@ Arithmetic:
 
 ***Important:** Only valid if the two operands are byte values*
 
-Relational:
+* Relational:
 
 | Operator | Description | Example  |
 |:---:|:--- |:---:|
@@ -140,7 +140,23 @@ Relational:
 | == | Equal to | `b := 3 == 2;` (b is 0) |
 | /= | Not equal to | `b := 3 /= 2;` (b is 1) |
 
-*Note: the result is either 0 or a 1, this serves as a boolean value.*
+*Note: the result is either 0 or 1, this serves as a boolean value.*
+***Important:** Only valid if the two operands are byte values*
+
+* Logical:
+
+| Operator | Description | Example  |
+|:---:|:--- |:---:|
+| && | And | `b := 0 && 1;` (b is 0) |
+| || | Or | `b := 0 || 1;` (b is 1) |
+
+* Unary
+| Operator | Description | Example  |
+|:---:|:--- |:---:|
+| ! | And | `b := 0 && 1;` (b is 0) |
+
+|  | And | `b := 0 && 1;` (b is 0) |
+
 
 ## Control Flow
 
