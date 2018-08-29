@@ -16,6 +16,18 @@ print(s); ? if the function print takes a node it wil treat it like a string and
 
 ## Lists
 
+Another syntactic sugar on wardscript serves for creating linked list in an easy way.
+```
+my_list := [1, 2, 4, 8, 16];
+? This generates a node with the folowing structure:
+    { $root := { $data := 1, $next := { $data := 2, next := ... } } }
+    as we see, the linked list is on the $root member which can be nil if the list is empty ( [] ),
+    the $data member contains the value of the element and the member $next is the reference to the next node.
+
+    root->(1->2->4->8->16->nil)
+?
+```
+
 ## Lambdas
 
 A lambda expression or an 'anonymous function' is a reduced syntaxis to create a function, a lambda just need a list of arguments and an expression, it automaticaly returns the result of that expresion.
@@ -25,6 +37,25 @@ $2 := func { f, x : func { y : f(x, y) } };
 ```
 
 ## Reduce operator
+
+The reduce operator is unique to wardscript, is not an arithmetic operator. The function of this operator is to eval and reduce some expression, this is useful when is more appropiate to eval an expression just once. Internally the interpreter evaluate the expression and saves the result in the ast instead of just using it.
+An example is:
+```
+f := func x, y: x:
+    x := x + y;
+end,
+f' := func x, y: x:
+    x := #(x + y);
+end;
+
+? Non-reducing ?
+present(f(2,4)); ? output: 6 ?
+present(f(2,5)); ? output: 7 ?
+? Reducing ?
+present(f'(2,4)); ? output: 6 ?
+present(f'(2,5)); ? output: 6 ?
+
+```
 
 ## Closures and the nonlocal keyword
 
