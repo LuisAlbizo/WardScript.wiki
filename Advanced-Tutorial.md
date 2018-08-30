@@ -92,3 +92,21 @@ end;
 ```
 this works exactly like the last example, the first way to use the **nonlocal** keyword is prefixing it to a name, then the name becomes nonlocal and search the variable starting from the higher scope, this way: `nonlocal name`.
 
+### Nonlocal assignments
+
+The second way to use the **nonlocal** keyword is by prefixing it to a list of assignments, if we made a nonlocal assignment then the names have to exist in the higher scopes.
+
+```
+generator := func start: g:
+    g := func step: start:
+        nonlocal start := start + step;
+    end;
+end;
+
+$g := generator(0);
+present($g(8)); ? output: 8 ?
+present($g(8)); ? output: 16 ?
+```
+
+
+
