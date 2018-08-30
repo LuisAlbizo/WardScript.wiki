@@ -74,14 +74,21 @@ present(add8(10)); ? output: 18 ?
 ```
 this works correctly even when the context where *f* was called the variable *x* was not declared, this is a closure.
  
-In this case the **nonlocal** keyword were not needed because wardscript by default searchs in the higher scopes when a name is required, but if we assign *x* inside *g* then we need a way to start searching from the higher scope, that is why exists the **nonlocal** keyword
+In this case the **nonlocal** keyword were not needed because wardscript by default searchs in the higher scopes recursively when a name is required and is not declared in the current scope, but if we assign *x* inside *g* then we need a way to start searching from the higher scope, that is why exists the **nonlocal** keyword
 ```
 f := func x: g:
     g := func y: y:
         x := nil;
         y := nonlocal x + y;
     end;
+end,
+
+f' := func x: g:
+    g := func x: x:
+        x := nonlocal x + x;
+    end;
 end;
+? f and f' do the same ?
 ```
 this works exactly like the last example, the first way to use the **nonlocal** keyword is prefixing it to a name, then the name becomes nonlocal and search the variable starting from the higher scope, this way: `nonlocal name`.
 
