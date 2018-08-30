@@ -59,3 +59,29 @@ present(f'(2,5)); ? output: 6 ?
 
 ## Closures and the nonlocal keyword
 
+See [closures on wikipedia](https://en.wikipedia.org/wiki/Closure_(computer_programming)) to understand what a closure is, in abstract a closure is the context (scope) where a function is created, so the  function will have some memory about the variables that existed in the moment when the function was created.
+
+Check the next example:
+```
+f := func x: g:
+    g := func y: y:
+        y := x + y;
+    end;
+end;
+
+add8 := f(8);
+present(add8(10)); ? output: 18 ?
+```
+this works correctly even when the context where *f* was called the variable *x* was not declared, this is a closure.
+ 
+In this case the **nonlocal** keyword were not needed because wardscript by default searchs in the higher scopes when a name is required, but if we assign *x* inside *g* then we need a way to start searching from the higher scope, that is why exists the **nonlocal** keyword
+```
+f := func x: g:
+    g := func y: y:
+        x := nil;
+        y := nonlocal x + y;
+    end;
+end;
+```
+this works exactly like the last example, the first way to use the **nonlocal** keyword is prefixing it to a name, then the name becomes nonlocal and search the variable starting from the higher scope, this way: `nonlocal name`.
+
