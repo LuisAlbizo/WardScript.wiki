@@ -24,7 +24,4 @@ To download the interpreter check the [repository](https://github.com/LuisAlbizo
     * [Lambdas](Advanced-Tutorial#lambdas)
     * [Reduce Operator](Advanced-Tutorial#reduce-operator)
     * [Closures and the nonlocal keyword](Advanced-Tutorial#closures-and-the-nonlocal-keyword)
-* [[Design]]
-* [[Implementation]]
-* [[Purpose]]
 
