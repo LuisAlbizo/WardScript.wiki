@@ -11,7 +11,7 @@ s := "My String";
     It is a linked list where $char is the byte value for the
     character and $next is another linked list or nil for
     the end of the string, like the following:
-    77->121->32->3->116->114->105->110->103->nil
+        77->121->32->3->116->114->105->110->103->nil
 ?
 print(s);
 ? if the function print takes a node it wil treat it like a
