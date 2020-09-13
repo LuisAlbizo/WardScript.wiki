@@ -6,11 +6,16 @@ In wardscript there is no string data type, but with the help of nodes and bytes
 ```
 s := "My String";
 ? s is a node 
-    The structure is: { $char := 77, $next := { $char := 121, $next := ... } }
-    It is a linked list where $char is the byte value for the carácter and $next is another linked list or nil for the end of the string, like the following:
+    The structure is:
+        { $char := 77, $next := { $char := 121, $next := ... } }
+    It is a linked list where $char is the byte value for the
+    character and $next is another linked list or nil for
+    the end of the string, like the following:
     77->121->32->3->116->114->105->110->103->nil
 ?
-print(s); ? if the function print takes a node it wil treat it like a string and will print character by character. 
+print(s);
+? if the function print takes a node it wil treat it like a
+    string and will print character by character. 
     the output will be "My String" (whitout end of line) ?
 ```
 
