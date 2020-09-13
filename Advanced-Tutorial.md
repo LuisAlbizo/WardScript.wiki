@@ -2,7 +2,7 @@
 
 ## Strings
 
-In wardscript there is no string data type, but with the help of nodes and bytes your can build one, even so there is a way for the interpreter to do this for you; with a syntactic sugar, just write the string you want between double quotes: **"string"**. This will result in a node with a byte and another node referencing to the next char.
+In wardscript there is no string data type, but with the help of nodes and bytes you can build one, even so there is a way for the interpreter to do this for you; with a syntactic sugar, just write the string you want between double quotes: **"string"**. This will result in a node with a byte and another node referencing to the next char.
 ```
 s := "My String";
 ? s is a node 
