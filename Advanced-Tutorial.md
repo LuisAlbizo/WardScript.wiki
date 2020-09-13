@@ -15,8 +15,8 @@ s := "My String";
 ?
 print(s);
 ? if the function print takes a node it wil treat it like a
-    string and will print character by character. 
-    the output will be "My String" (whitout end of line) ?
+string and will print character by character. 
+the output will be "My String" (whitout end of line) ?
 ```
 
 ## Lists
