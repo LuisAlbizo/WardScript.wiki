@@ -1,6 +1,6 @@
 # Introduction
 
-This tutorial is intended for users who already know at least one high level language such as lua or Python.
+This tutorial is intended for users who already know at least one high level language such as Lua or Python.
 WardScript claims to be simple and easy to learn, but it's recommended to have a basic knowledge on programming.
 
 WardScript has only 8 keywords: **if then else end loop func nonlocal exit**.
